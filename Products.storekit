@@ -1,0 +1,51 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "5F3C1E2A",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : true,
+      "internalID" : "6740000001",
+      "localizations" : [
+        {
+          "description" : "Unlocks all settings, clock faces and hands.",
+          "displayName" : "Unlock Settings",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Schaltet alle Einstellungen, Zifferblätter und Zeiger frei.",
+          "displayName" : "Einstellungen freischalten",
+          "locale" : "de"
+        }
+      ],
+      "productID" : "systems.sieber.fsclock.settings",
+      "referenceName" : "Unlock Settings",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
